@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Restaurant</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <div class="navbar">
+    <div class="logo">Restaurant</div>
+    <ul class="links">
+      <li>Home</li>
+      <li>Menu</li>
+      <li>About</li>
+      <li>Location</li>
+      <li>Contact</li>
+    </ul>
+    <div class="icons">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <i class="fa-solid fa-bars"></i>
+    </div>
+  </div>
+
+  <div class="hero">
+    <div class="left">
+      <span class="left1">Are You Hungry?</span>
+      <span class="left2">Don't Wait</span>
+      <span class="left3">Let's start to order food now</span>
+      <span class="left4"><a href="#">Check out Menu</a></span>
+    </div>
+    <div class="food" id="food"></div>
+  </div>
+
+  <div class="items">
+    <div id="food1"></div>
+    <div id="food2"></div>
+    <div id="food3"></div>
+    <div id="food4"></div>
+  </div>
+
+  <script>
+    const food = document.getElementById("food");
+    document.getElementById("food1").addEventListener("click", () => {
+      food.style.backgroundImage = "url('food1.png')";
+    });
+    document.getElementById("food2").addEventListener("click", () => {
+      food.style.backgroundImage = "url('food2.jpeg')";
+    });
+    document.getElementById("food3").addEventListener("click", () => {
+      food.style.backgroundImage = "url('food3.jpg')";
+    });
+    document.getElementById("food4").addEventListener("click", () => {
+      food.style.backgroundImage = "url('food4.png')";
+    });
+  </script>
+
+</body>
+</html>
